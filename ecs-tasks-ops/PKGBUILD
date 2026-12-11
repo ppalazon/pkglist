@@ -1,4 +1,4 @@
-# Maintainer: Pablo Palazon <ppalazon@antara.ws>
+# Maintainer: Pablo Palazon <git@ppalazon.dev>
 pkgname="ecs-tasks-ops"
 pkgdesc="Ecs Tasks Ops - Manage ssh connections to ECS docker containers"
 url="https://github.com/ppalazon/ecs-tasks-ops"
@@ -25,11 +25,11 @@ makedepends=("python-build" "python-installer" "python-wheel")
 # }
 
 build() {
-    cd "$_name-$pkgver"
-    python -m build --wheel --no-isolation
+  cd "$_name-$pkgver"
+  python -m build --wheel --no-isolation
 }
 
 package() {
-    cd "$_name-$pkgver"
-    python -m installer --destdir="$pkgdir" dist/*.whl
+  cd "$_name-$pkgver"
+  python -m installer --destdir="$pkgdir" dist/*.whl
 }
