@@ -16,6 +16,7 @@ correspond package repo in the AUR.
 | `ecs-tasks-ops`      | [aur.archlinux.org/packages/ecs-tasks-ops](https://aur.archlinux.org/packages/ecs-tasks-ops)           |
 | `floci-cli-bin`      | [aur.archlinux.org/packages/floci-cli-bin](https://aur.archlinux.org/packages/floci-cli-bin)           |
 | `fusesoc`            | [aur.archlinux.org/packages/fusesoc](https://aur.archlinux.org/packages/fusesoc)                       |
+| `openappa-bin`       | [aur.archlinux.org/packages/openappa-bin](https://aur.archlinux.org/packages/openappa-bin)             |
 | `python-edalize`     | [aur.archlinux.org/packages/python-edalize](https://aur.archlinux.org/packages/python-edalize)         |
 | `python-okonomiyaki` | [aur.archlinux.org/packages/python-okonomiyaki](https://aur.archlinux.org/packages/python-okonomiyaki) |
 | `python-simplesat`   | [aur.archlinux.org/packages/python-simplesat](https://aur.archlinux.org/packages/python-simplesat)     |
